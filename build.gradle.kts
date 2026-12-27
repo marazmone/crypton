@@ -16,7 +16,7 @@ buildscript {
 }
 
 plugins {
-    id("io.gitlab.arturbosch.detekt").version("1.22.0")
+    id("io.gitlab.arturbosch.detekt").version("1.23.8")
     id("org.jlleitschuh.gradle.ktlint").version("10.3.0")
 }
 
